@@ -26,5 +26,14 @@ SNMP Public Strings
 Default FTP , SSH, Telnet  
 Bluekeep  
 
+**lateral movements**
+DCOM
+WMI
+PSexec
 
-**lateral movements
+**Share Enumeration**
+Sharesearch
+msf
+smbclient
+smbmap
+crackmapexec
