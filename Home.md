@@ -1,7 +1,7 @@
 Commands , Cheat-sheets, Techniques, and Baselines stuff  
 
 
-**Attack/Exploit/Technique** 
+**Attack/Exploit/Technique**   
 Local Admin Account Reuse  
 NTLM Relay  
 Name Service Poisoning  
