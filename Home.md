@@ -1,4 +1,4 @@
-Commands , Cheat-sheets, Techniques, and Baselines stuff
+Commands , Cheat-sheets, Techniques, and Baselines stuff  
 
 
 **Attack/Exploit/Technique** 
@@ -15,7 +15,7 @@ Kerberoasting
 Constrained Delegation  
 BloodHound  
 
-**accomplished with msf** 
+**accomplished with msf**  
 Eternal Blue  
 Anonymous SMB  
 Anonymous NFS  
