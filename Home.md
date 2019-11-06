@@ -26,3 +26,5 @@ SNMP Public Strings
 Default FTP , SSH, Telnet  
 Bluekeep  
 
+
+**lateral movements
