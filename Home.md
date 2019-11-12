@@ -9,12 +9,12 @@ This page will serve as both a wiki/reference and script repo for all the things
 -deploy report writing platform (roadmap-completion: 11/15/19)  
 -consider pushing this data into csv's and then django modules  
 -additions to ipt script  
-        -username enumeration  
+        <p>username enumeration  
                 -kerbrute preauth (low detection, no lockout)  
-                -snmp  
+                 -snmp  
                 -RID cycling  
                 -External sources (harvester, discover, linkedIn scraping, etc)  
-  
+        </p>
 # Methodology | Order of Operations ##
 ##Start NMAP/Initial Recon Scan:
 (Self Explanatory)
